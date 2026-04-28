@@ -1,0 +1,9 @@
+Replace this file with your chosen license. Health Charted core uses CC BY-NC-SA 4.0; modules may use any compatible license. There is no default — you must declare one.
+
+Common choices:
+- CC BY-NC-SA 4.0 (matches HC core)
+- MIT (permissive)
+- Apache 2.0 (permissive with patent grant)
+- Proprietary (custom)
+
+After choosing, replace this file's contents with the full license text. Update the `license` field in MODULE.json with the SPDX identifier or short name.

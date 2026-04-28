@@ -1,0 +1,25 @@
+{
+  "name": "your-module-name",
+  "version": "0.1.0",
+  "namespace": "your-module-name",
+  "description": "One-sentence factual description of your module's domain.",
+  "license": "REPLACE-WITH-SPDX-IDENTIFIER",
+  "requires_hc_min_version": "1.8.0",
+  "author": {
+    "name": "Your Name",
+    "url": "https://your-website-or-github.example"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/health-charted-module-your-module-name.git"
+  },
+  "domain_triggers": "Describe when this module is generally relevant to user input.",
+  "salience_hints": "Describe state-based observations that may warrant module reasoning.",
+  "guides": [
+    {
+      "file": "guides/example-guide.md",
+      "trigger": "Replace with the trigger condition for your guide. Remove this entry if you have no guides."
+    }
+  ],
+  "submodules": []
+}
